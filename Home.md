@@ -3,12 +3,9 @@ Bienvenidos a la pagina de mi proyecto de aula
 ## Proyecto
 ### Integrantes
 
-|NOMBRE                   |CORREO                         |
+|NOMBRE                   |ROL SCRUM                      |
 |-------------------------|-------------------------------|
 |Javier Orozco Bolaño     |Developer                      |
-|Mauricio Rosero Campo    |Developer                      |
+|Mauricio Rosero Campo    |Scrum Master                   |
 |Airon Urrutia Velasquez  |Developer                      |
 
-### Feedback semana 5
-
-No esta listando los regisros de SQL Lite, no almacena en el motor de DB esperado, la app sigue apuntando a la logicaMock
